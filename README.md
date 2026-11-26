@@ -1,5 +1,7 @@
 # tessera
 
+[![tests](https://github.com/18971181532/tessera/actions/workflows/tests.yml/badge.svg)](https://github.com/18971181532/tessera/actions/workflows/tests.yml)
+
 **Two renderers, one scene.** A scanline rasteriser and a ray caster, written
 from scratch in pure Python, sharing the same geometry, the same camera, the
 same shading function and the same sample grid — so that every pixel they
