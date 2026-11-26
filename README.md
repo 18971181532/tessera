@@ -337,7 +337,7 @@ sentence would have been cherry-picking.
 * **One sample of geometry, one material model.** Blinn–Phong with three
   directional lights. This is a testbed for the *pipeline*, not a renderer to
   ship a game with.
-* **Speed.** Roughly 19,000 rays per second. The tracer is 2.7× slower than
+* **Speed.** Roughly 19,000 rays per second. The tracer is 2.6× slower than
   the rasteriser on 11,000 triangles, and both are Python.
 
 ## Project layout
